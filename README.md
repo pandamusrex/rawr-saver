@@ -1,6 +1,8 @@
 # Rawr Saver
 
 - Inspired by the bouncing DVD logo screen savers of the 80s, but this once bounces "Rexxy Says Rawr" in magenta and cyan
+- Coded in Swift for MacOS
+- No AI was used to write this - you're getting my Swift abilities and yeah it could be optimized
 
 ## Build It
 - Open the project in Xcode 27.3 or newer
