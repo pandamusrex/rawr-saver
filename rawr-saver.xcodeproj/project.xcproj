@@ -26,6 +26,7 @@
       "id": "2AF71FE930D1846300BE2D96",
       "product": "Products/rawr-saver.saver",
       "product-type": "bundle",
+      "last-swift-migration": "27.3",
       "build-phases": [
         "headers",
         "compile-sources",
@@ -33,6 +34,7 @@
         "resources",
       ],
       "build-settings": {
+        "CLANG_ENABLE_MODULES": "YES",
         "CODE_SIGN_STYLE": "Automatic",
         "COMBINE_HIDPI_IMAGES": "YES",
         "CURRENT_PROJECT_VERSION": "1",
@@ -45,6 +47,8 @@
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "STRING_CATALOG_GENERATE_SYMBOLS": "YES",
         "SWIFT_EMIT_LOC_STRINGS": "YES",
+        "SWIFT_OPTIMIZATION_LEVEL[config=Debug]": "-Onone",
+        "SWIFT_VERSION": "6.0",
         "WRAPPER_EXTENSION": "saver",
       },
     },
